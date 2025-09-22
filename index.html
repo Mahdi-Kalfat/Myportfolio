@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahdi Kalfat - Portfolio</title>
+  <link rel="icon" type="image/x-icon" href="assets/imgs/ico.ico">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            'inter': ['Inter', 'sans-serif'],
+            'code': ['Fira Code', 'monospace'],
+          },
+          animation: {
+            'float': 'float 6s ease-in-out infinite',
+            'glow': 'glow 2s ease-in-out infinite alternate',
+            'fadeInUp': 'fadeInUp 0.6s ease-out',
+            'slideInLeft': 'slideInLeft 0.8s ease-out',
+            'slideInRight': 'slideInRight 0.8s ease-out',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-gray-200 font-inter min-h-screen overflow-x-hidden">
+  <!-- Animated Background Elements -->
+  <div class="fixed inset-0 overflow-hidden pointer-events-none">
+    <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl animate-float"></div>
+    <div class="absolute top-3/4 right-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl animate-float" style="animation-delay: -3s;"></div>
+    <div class="absolute top-1/2 left-1/2 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl animate-float" style="animation-delay: -1.5s;"></div>
+  </div>
+  
+
+  <div class="relative z-10 flex items-center justify-center min-h-screen p-4">
+  <div class="relative z-10 flex items-center justify-center min-h-screen p-4">
+    <!-- Main Container -->
+    <div class="flex flex-col lg:flex-row gap-8 max-w-7xl w-full mx-auto items-center justify-center">
+      
+      <!-- Enhanced Sidebar -->
+      <aside class="w-full lg:w-96 glass-card p-8 animate-slideInLeft" style="height: 800px;">
+        <div class="text-center relative">
+          <!-- Status Indicator -->
+          <div class="absolute top-0 right-0 flex items-center space-x-2">
+            <div class="w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
+            <span class="text-xs text-green-400 font-medium">Available</span>
+          </div>
+          
+          <!-- Profile Picture with Animation -->
+          <div class="relative mx-auto w-36 h-36 mb-6">
+            <div class="absolute inset-0 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-full animate-glow"></div>
+            <img src="assets/imgs/me.png" alt="Profile" class="relative w-32 h-32 rounded-full border-4 border-white/20 mx-auto mt-2 hover:scale-105 transition-transform duration-300">
+          </div>
+          
+          <h2 class="text-3xl font-bold bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent mb-2">Mahdi Kalfat</h2>
+          <p class="text-cyan-400 font-semibold text-lg mb-2">IT Engineer</p>
+          <p class="text-gray-400 text-sm mb-6">Full-Stack Developer & AI Enthusiast</p>
+        </div>
+
+        <hr class="my-6 border-gray-700/50">
+
+        <!-- Enhanced Contact Info -->
+        <div class="space-y-4">
+          <div class="flex items-center space-x-3 hover:bg-white/5 p-2 rounded-lg transition-colors duration-200">
+            <div class="w-10 h-10 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center">
+              <i class="fas fa-envelope text-white text-sm"></i>
+            </div>
+            <div>
+              <p class="text-xs text-gray-400 uppercase tracking-wide">Email</p>
+              <p class="text-sm font-medium">Kalfat.mehdi@esprit.tn</p>
+            </div>
+          </div>
+          
+          <div class="flex items-center space-x-3 hover:bg-white/5 p-2 rounded-lg transition-colors duration-200">
+            <div class="w-10 h-10 bg-gradient-to-r from-green-500 to-emerald-500 rounded-lg flex items-center justify-center">
+              <i class="fas fa-phone text-white text-sm"></i>
+            </div>
+            <div>
+              <p class="text-xs text-gray-400 uppercase tracking-wide">Phone</p>
+              <p class="text-sm font-medium">+216 22 688 314</p>
+            </div>
+          </div>
+          
+          <div class="flex items-center space-x-3 hover:bg-white/5 p-2 rounded-lg transition-colors duration-200">
+            <div class="w-10 h-10 bg-gradient-to-r from-purple-500 to-pink-500 rounded-lg flex items-center justify-center">
+              <i class="fas fa-calendar text-white text-sm"></i>
+            </div>
+            <div>
+              <p class="text-xs text-gray-400 uppercase tracking-wide">Born</p>
+              <p class="text-sm font-medium">Aug 6, 2002</p>
+            </div>
+          </div>
+          
+          <div class="flex items-center space-x-3 hover:bg-white/5 p-2 rounded-lg transition-colors duration-200">
+            <div class="w-10 h-10 bg-gradient-to-r from-orange-500 to-red-500 rounded-lg flex items-center justify-center">
+              <i class="fas fa-map-marker-alt text-white text-sm"></i>
+            </div>
+            <div>
+              <p class="text-xs text-gray-400 uppercase tracking-wide">Location</p>
+              <p class="text-sm font-medium">Tunis, Tunisia</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Enhanced Social Links -->
+        <div class="mt-8">
+          <p class="text-xs text-gray-400 uppercase tracking-wide mb-4">Connect With Me</p>
+          <div class="flex justify-center gap-3">
+            <a href="https://www.linkedin.com/in/mahdi-kalfat-625a3327b" class="social-btn bg-blue-700 hover:bg-blue-800">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/Mahdi-Kalfat" class="social-btn bg-gray-800 hover:bg-gray-900">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Enhanced Main Content -->
+      <main class="w-full lg:w-[800px] glass-card p-8 animate-slideInRight overflow-hidden" style="height: 800px; display: flex; flex-direction: column;">
+        <!-- Modern Tab Navigation -->
+        <nav class="flex flex-wrap gap-2 mb-8 p-1 bg-black/20 rounded-xl backdrop-blur-sm flex-shrink-0">
+          <button class="tab-btn modern-tab active" data-tab="about">
+            <i class="fas fa-user mr-2"></i>About
+          </button>
+          <button class="tab-btn modern-tab" data-tab="resume">
+            <i class="fas fa-file-alt mr-2"></i>Resume
+          </button>
+          <button class="tab-btn modern-tab" data-tab="portfolio">
+            <i class="fas fa-briefcase mr-2"></i>Portfolio
+          </button>
+          <button class="tab-btn modern-tab" data-tab="certifications">
+            <i class="fas fa-certificate mr-2"></i>Certifications
+          </button>
+          <button class="tab-btn modern-tab" data-tab="contact">
+            <i class="fas fa-envelope mr-2"></i>Contact
+          </button>
+        </nav>
+
+        <!-- Scrollable Content Container -->
+        <div class="flex-1 overflow-y-auto pr-2 main-content-scroll">
+
+        <!-- Enhanced About Section -->
+        <section id="about" class="tab-content block">
+          <div class="mb-8">
+            <h1 class="text-4xl font-bold bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent mb-4">
+              About Me
+            </h1>
+            <div class="w-20 h-1 bg-gradient-to-r from-cyan-400 to-blue-400 rounded-full mb-6"></div>
+          </div>
+          
+          <div class="grid lg:grid-cols-1 gap-8 mb-8">
+            <div>
+              <p class="text-gray-300 leading-relaxed mb-6">
+                I am a passionate <span class="text-cyan-400 font-semibold">final-year engineering student</span> specializing in 
+                <span class="text-blue-400 font-semibold">Web Development</span>, 
+                <span class="text-purple-400 font-semibold">Cybersecurity</span>, and 
+                <span class="text-green-400 font-semibold">Artificial Intelligence</span>. 
+              </p>
+              <p class="text-gray-300 leading-relaxed mb-6">
+                My passion lies in building innovative solutions that combine cutting-edge technology with creative design thinking. 
+                I strive to create digital experiences that are not only functional but also beautiful and intuitive.
+              </p>
+              
+              <div class="flex flex-wrap gap-3 mb-6">
+                <span class="px-3 py-1 bg-cyan-500/20 text-cyan-400 rounded-full text-sm border border-cyan-500/30">#WebDeveloper</span>
+                <span class="px-3 py-1 bg-purple-500/20 text-purple-400 rounded-full text-sm border border-purple-500/30">#AIEnthusiast</span>
+                <span class="px-3 py-1 bg-green-500/20 text-green-400 rounded-full text-sm border border-green-500/30">#DevOps</span>
+                <span class="px-3 py-1 bg-orange-500/20 text-orange-400 rounded-full text-sm border border-orange-500/30">#Innovation</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="flex flex-wrap gap-4 mb-8">
+              <a href="assets/pdf/cv.pdf" class="modern-btn primary" download="cv.pdf">
+                <i class="fas fa-download mr-2"></i>Download CV
+              </a>
+            <a href="#contact" class="modern-btn secondary" onclick="switchTab('contact')">
+              <i class="fas fa-paper-plane mr-2"></i>Let's Talk
+            </a>
+          </div>
+
+          <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-6 flex items-center">
+              <i class="fas fa-rocket mr-3 text-cyan-400"></i>What I'm Doing
+            </h2>
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="modern-card group">
+                <div class="flex items-start space-x-4">
+                  <div class="w-12 h-12 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform duration-300 icon-bg">
+                    <i class="fas fa-code text-white"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-cyan-400 mb-2"> Web Development </h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">High-quality development of websites and web applications using modern frameworks and technologies.</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="modern-card group">
+                <div class="flex items-start space-x-4">
+                  <div class="w-12 h-12 bg-gradient-to-r from-green-500 to-emerald-500 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform duration-300 icon-bg">
+                    <i class="fas fa-server text-white"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-green-400 mb-2">DevOps & Cloud</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">Streamlined CI/CD pipelines, cloud infrastructure, and automated deployment solutions.</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="modern-card group">
+                <div class="flex items-start space-x-4">
+                  <div class="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform duration-300 icon-bg">
+                    <i class="fas fa-brain text-white"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-purple-400 mb-2">AI & Machine Learning</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">Building intelligent systems, machine learning models, and AI-powered applications.</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="modern-card group">
+                <div class="flex items-start space-x-4">
+                  <div class="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform duration-300 icon-bg">
+                    <i class="fas fa-palette text-white"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-orange-400 mb-2">UI/UX Design</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">Crafting beautiful, intuitive, and user-centered digital experiences with modern design principles.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Enhanced Resume Section -->
+        <section id="resume" class="tab-content hidden">
+          <div class="mb-8">
+            <h1 class="text-4xl font-bold bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent mb-4">Resume</h1>
+            <div class="w-20 h-1 bg-gradient-to-r from-cyan-400 to-blue-400 rounded-full mb-6"></div>
+          </div>
+
+          <div class="grid lg:grid-cols-2 gap-8">
+            <!-- Education -->
+            <div class="space-y-6">
+              <h2 class="text-2xl font-bold flex items-center mb-6">
+                <i class="fas fa-graduation-cap mr-3 text-cyan-400"></i>Education
+              </h2>
+              
+              <div class="timeline-item">
+                <div class="timeline-marker bg-cyan-500"></div>
+                <div class="timeline-content">
+                  <h3 class="font-bold text-white">Final Year, Computer Science Engineering</h3>
+                  <p class="text-cyan-400 text-sm mb-2">Esprit Tunis, TU, Tunisia</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker bg-blue-500"></div>
+                <div class="timeline-content">
+                  <h3 class="font-bold text-white">2nd Cycle, Computer Science Engineering</h3>
+                  <p class="text-blue-400 text-sm mb-2">Esprit Tunis, TU, Tunisia</p>
+                  <p class="text-gray-300 text-sm">Advanced courses in Artificial Intelligence, Machine Learning, Cybersecurity, Software Engineering, Data Science</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker bg-purple-500"></div>
+                <div class="timeline-content">
+                  <h3 class="font-bold text-white">1st Cycle, Computer Science Engineering</h3>
+                  <p class="text-purple-400 text-sm mb-2">Esprit Tunis, TU, Tunisia</p>
+                  <p class="text-gray-300 text-sm">Introduction to programming, algorithms, and languages (SDL, PHP, Qt Creator)</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker bg-pink-500"></div>
+                <div class="timeline-content">
+                  <h3 class="font-bold text-white">Baccalaureate</h3>
+                  <p class="text-pink-400 text-sm mb-2">Hanibal Tunis, TU, Tunisia</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Experience -->
+            <div class="space-y-6">
+              <h2 class="text-2xl font-bold flex items-center mb-6">
+                <i class="fas fa-briefcase mr-3 text-purple-400"></i>Experience
+              </h2>
+              
+              <div class="timeline-item">
+                <div class="timeline-marker bg-purple-500"></div>
+                <div class="timeline-content">
+                  <h3 class="font-bold text-white">AI Assistant Developer Intern</h3>
+                  <p class="text-purple-400 text-sm mb-2">Tritux Group, Tunis, TU, Tunisia</p>
+                  <p class="text-gray-400 text-sm mb-2">Project: AI Assistant for Companies</p>
+                  <ul class="text-gray-300 text-sm space-y-1">
+                    <li>• Developed a fully automated AI assistant integrating MCP servers, LLM agents, and RAGs.</li>
+                    <li>• Built front-end web interface using React and JavaScript.</li>
+                    <li>• Focused on AI integration and cross-platform communication.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker bg-green-500"></div>
+                <div class="timeline-content">
+                  <h3 class="font-bold text-white">Full-Stack Developer Intern</h3>
+                  <p class="text-green-400 text-sm mb-2">Gust IT, Tunis, TU, Tunisia</p>
+                  <p class="text-gray-400 text-sm mb-2">Project: E-Commerce Web Application</p>
+                  <ul class="text-gray-300 text-sm space-y-1">
+                    <li>• Built a complete e-commerce web application using Spring Boot (backend), Angular (frontend), and MySQL (database).</li>
+                    <li>• Implemented secure authentication and user management.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker bg-blue-500"></div>
+                <div class="timeline-content">
+                  <h3 class="font-bold text-white">Front-End Developer Intern</h3>
+                  <p class="text-blue-400 text-sm mb-2">KHS Consulting, Tunis, TU, Tunisia</p>
+                  <p class="text-gray-400 text-sm mb-2">Project: Angular Security Web Application</p>
+                  <ul class="text-gray-300 text-sm space-y-1">
+                    <li>• Developed an Angular web application focused on user authentication and security.</li>
+                    <li>• Improved security features and implemented interactive UI components.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skills Section -->
+          <div class="mt-12">
+            <h2 class="text-2xl font-bold flex items-center mb-8">
+              <i class="fas fa-tools mr-3 text-orange-400"></i>Technical Skills
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+              <div class="skill-category">
+                <h3 class="font-semibold text-cyan-400 mb-4">Frontend</h3>
+                <div class="space-y-3">
+                  <div class="skill-item">
+                    <span class="text-sm">React.js</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                  </div>
+                  <div class="skill-item">
+                    <span class="text-sm">Vue.js</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+                  </div>
+                  <div class="skill-item">
+                    <span class="text-sm">TypeScript</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="skill-category">
+                <h3 class="font-semibold text-purple-400 mb-4">Backend</h3>
+                <div class="space-y-3">
+                  <div class="skill-item">
+                    <span class="text-sm">Node.js</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 88%"></div></div>
+                  </div>
+                  <div class="skill-item">
+                    <span class="text-sm">Python</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 92%"></div></div>
+                  </div>
+                  <div class="skill-item">
+                    <span class="text-sm">MongoDB</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="skill-category">
+                <h3 class="font-semibold text-green-400 mb-4">AI & DevOps</h3>
+                <div class="space-y-3">
+                  <div class="skill-item">
+                    <span class="text-sm">Machine Learning</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                  </div>
+                  <div class="skill-item">
+                    <span class="text-sm">MCP</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+                  </div>
+                  <div class="skill-item">
+                    <span class="text-sm">LLM</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Enhanced Portfolio Section -->
+        <section id="portfolio" class="tab-content hidden">
+          <div class="mb-8">
+            <h1 class="text-4xl font-bold bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent mb-4">Portfolio</h1>
+            <div class="w-20 h-1 bg-gradient-to-r from-cyan-400 to-blue-400 rounded-full mb-6"></div>
+          </div>
+
+          <!-- Filter Buttons -->
+          <div class="flex flex-wrap gap-3 mb-8">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="web">Web Apps</button>
+            <button class="filter-btn" data-filter="ai">AI/ML</button>
+            <button class="filter-btn" data-filter="mobile">Mobile</button>
+          </div>
+
+          <!-- Projects Grid -->
+          <div class="grid md:grid-cols-2 gap-6">
+            <!-- AI Assistant for Companies -->
+            <div class="project-card" data-category="ai">
+              <div class="project-image" style="background-image: url('assets/imgs/ai.jpg'); background-size: cover; background-position: center;"></div>
+              <div class="project-info">
+                <h3 class="font-bold text-white mb-2">AI Assistant for Companies (Ongoing)</h3>
+                <p class="text-gray-400 text-sm mb-4">Automated AI assistant integrating Trello, Gmail, and Calendar MCP servers into a unified LLM agent. Summarizes info and provides insights via web interface. Next: RAGs integration.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">LLM</span>
+                  <span class="tech-tag">MCP</span>
+                  <span class="tech-tag">React</span>
+                  <span class="tech-tag">JavaScript</span>
+                </div>
+                <div class="flex gap-3 mt-4">
+                  <a href="https://github.com/Mahdi-Kalfat/Trello-mcp" target="_blank" class="inline-flex items-center px-3 py-1.5 bg-gray-800 hover:bg-gray-700 text-white text-xs rounded-lg transition-colors duration-200">
+                    <i class="fab fa-github mr-2"></i>View Code
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- DevOps Project -->
+            <div class="project-card" data-category="devops">
+              <div class="project-image" style="background-image: url('assets/imgs/devops.png'); background-size: cover; background-position: center;"></div>
+              <div class="project-info">
+                <h3 class="font-bold text-white mb-2">DevOps Project</h3>
+                <p class="text-gray-400 text-sm mb-4">Set up CI and monitoring pipelines using Docker, Nexus, Grafana, and other DevOps tools.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag">Docker</span>
+                  <span class="tech-tag">Nexus</span>
+                  <span class="tech-tag">Grafana</span>
+                  <span class="tech-tag">DevOps</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Microservices Integration Project -->
+            <div class="project-card" data-category="web">
+              <div class="project-image" style="background-image: url('assets/imgs/microservice.png'); background-size: cover; background-position: center;"></div>
+              <div class="project-info">
+                <h3 class="font-bold text-white mb-2">Microservices Integration Project</h3>
+                <p class="text-gray-400 text-sm mb-4">Integrated Spring Boot and Express (backend) with Angular and React (frontend), using SQL and MongoDB. Secure connections via Eureka.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag">Spring Boot</span>
+                  <span class="tech-tag">Express</span>
+                  <span class="tech-tag">Angular</span>
+                  <span class="tech-tag">React</span>
+                  <span class="tech-tag">SQL</span>
+                  <span class="tech-tag">MongoDB</span>
+                  <span class="tech-tag">Eureka</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Emergency Management Web Application -->
+            <div class="project-card" data-category="ai">
+              <div class="project-image" style="background-image: url('assets/imgs/emergency.jpg'); background-size: cover; background-position: center;"></div>
+              <div class="project-info">
+                <h3 class="font-bold text-white mb-2">Emergency Management Web Application</h3>
+                <p class="text-gray-400 text-sm mb-4">Web app for emergency services to manage resources. AI features: blood sugar prediction, facial recognition for security.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag">React</span>
+                  <span class="tech-tag">Express</span>
+                  <span class="tech-tag">MongoDB</span>
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Machine Learning</span>
+                </div>
+                <div class="flex gap-3 mt-4">
+                  <a href="https://github.com/Mahdi-Kalfat/Emergency_System" target="_blank" class="inline-flex items-center px-3 py-1.5 bg-gray-800 hover:bg-gray-700 text-white text-xs rounded-lg transition-colors duration-200">
+                    <i class="fab fa-github mr-2"></i>View Code
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- ADPH Desktop Application for ADHD Centers -->
+            <div class="project-card" data-category="web">
+              <div class="project-image" style="background-image: url('assets/imgs/adhd.jpg'); background-size: cover; background-position: center;"></div>
+              <div class="project-info">
+                <h3 class="font-bold text-white mb-2">ADPH Desktop Application for ADHD Centers</h3>
+                <p class="text-gray-400 text-sm mb-4">Desktop app to assist ADHD centers in managing patient data and activities.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag">Qt</span>
+                  <span class="tech-tag">C++</span>
+                  <span class="tech-tag">Python</span>
+                </div>
+                <div class="flex gap-3 mt-4">
+                  <a href="https://github.com/Mahdi-Kalfat/ADPH" target="_blank" class="inline-flex items-center px-3 py-1.5 bg-gray-800 hover:bg-gray-700 text-white text-xs rounded-lg transition-colors duration-200">
+                    <i class="fab fa-github mr-2"></i>View Code
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Arduino Flame & Gas Detection Project -->
+            <div class="project-card" data-category="ai">
+              <div class="project-image" style="background-image: url('assets/imgs/arduino.png'); background-size: cover; background-position: center;"></div>
+              <div class="project-info">
+                <h3 class="font-bold text-white mb-2">Arduino Flame & Gas Detection Project</h3>
+                <p class="text-gray-400 text-sm mb-4">IoT device for detecting flames and hazardous gases for safety monitoring.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag">Arduino</span>
+                  <span class="tech-tag">Sensors</span>
+                  <span class="tech-tag">C++</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- FiveM Roleplay Game Server -->
+            <div class="project-card" data-category="web">
+              <div class="project-image" style="background-image: url('assets/imgs/fivem.png'); background-size: cover; background-position: center;"></div>
+              <div class="project-info">
+                <h3 class="font-bold text-white mb-2">FiveM Roleplay Game Server</h3>
+                <p class="text-gray-400 text-sm mb-4">Custom FiveM game server with player interactions, scripts, and secure network logic.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag">Lua</span>
+                  <span class="tech-tag">MySQL</span>
+                  <span class="tech-tag">FiveM</span>
+                  <span class="tech-tag">Security</span>
+                </div>
+                <div class="flex gap-3 mt-4">
+                  <a href="https://github.com/Mahdi-Kalfat/PrimeRolePlay" target="_blank" class="inline-flex items-center px-3 py-1.5 bg-gray-800 hover:bg-gray-700 text-white text-xs rounded-lg transition-colors duration-200">
+                    <i class="fab fa-github mr-2"></i>View Code
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Enhanced Certifications Section -->
+        <section id="certifications" class="tab-content hidden">
+          <div class="mb-8">
+            <h1 class="text-4xl font-bold bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent mb-4">Certifications</h1>
+            <div class="w-20 h-1 bg-gradient-to-r from-cyan-400 to-blue-400 rounded-full mb-6"></div>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="cert-card">
+              <div class="cert-icon bg-gradient-to-r from-blue-500 to-cyan-500">
+                <i class="fas fa-laptop-code text-white"></i>
+              </div>
+              <div class="cert-info">
+                <h3 class="font-bold text-white mb-2">Full Stack Angular & Spring Boot</h3>
+                <p class="text-blue-400 text-sm mb-2">Gust IT</p>
+                <p class="text-gray-400 text-sm mb-3">Issued: 2024</p>
+                <a href="#" class="cert-verify">Verify Certificate</a>
+              </div>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-icon bg-gradient-to-r from-green-500 to-emerald-500">
+                <i class="fab fa-react text-white"></i>
+              </div>
+              <div class="cert-info">
+                <h3 class="font-bold text-white mb-2">Full Stack React & Express</h3>
+                <p class="text-green-400 text-sm mb-2">Trunisian Training Consulting</p>
+                <p class="text-gray-400 text-sm mb-3">Issued: 2023</p>
+                <a href="#" class="cert-verify">Verify Certificate</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Enhanced Contact Section -->
+        <section id="contact" class="tab-content hidden">
+          <div class="mb-8">
+            <h1 class="text-4xl font-bold bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent mb-4">Let's Work Together</h1>
+            <div class="w-20 h-1 bg-gradient-to-r from-cyan-400 to-blue-400 rounded-full mb-6"></div>
+          </div>
+
+          <div class="grid lg:grid-cols-2 gap-8">
+            <div>
+              <p class="text-gray-300 mb-8 leading-relaxed">
+                I'm always excited to work on new projects and collaborate with amazing people. 
+                Whether you have a project in mind or just want to connect, feel free to reach out!
+              </p>
+
+              <div class="space-y-6">
+                <div class="contact-method">
+                  <div class="contact-icon bg-gradient-to-r from-blue-500 to-cyan-500">
+                    <i class="fas fa-envelope"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-white mb-1">Email</h3>
+                    <p class="text-gray-400">Kalfat.mehdi@esprit.tn</p>
+                  </div>
+                </div>
+
+                <div class="contact-method">
+                  <div class="contact-icon bg-gradient-to-r from-green-500 to-emerald-500">
+                    <i class="fas fa-phone"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-white mb-1">Phone</h3>
+                    <p class="text-gray-400">+216 22 688 314</p>
+                  </div>
+                </div>
+
+                <div class="contact-method">
+                  <div class="contact-icon bg-gradient-to-r from-purple-500 to-pink-500">
+                    <i class="fas fa-map-marker-alt"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-white mb-1">Location</h3>
+                    <p class="text-gray-400">Tunis, Tunisia</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <form action="mailto:Kalfat.mehdi@esprit.tn" method="POST" enctype="text/plain" class="space-y-6 contact-form" id="contactForm">
+                <div class="form-group">
+                  <label class="form-label">Your Name</label>
+                  <input type="text" name="name" class="form-input" placeholder="Enter your name" required>
+                </div>
+                
+                <div class="form-group">
+                  <label class="form-label">Email Address</label>
+                  <input type="email" name="email" class="form-input" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                  <label class="form-label">Subject</label>
+                  <input type="text" name="subject" class="form-input" placeholder="What's this about?" required>
+                </div>
+                
+                <div class="form-group">
+                  <label class="form-label">Message</label>
+                  <textarea name="message" class="form-input" rows="5" placeholder="Tell me about your project..." required></textarea>
+                </div>
+                
+                <button type="submit" class="modern-btn primary w-full" id="submitBtn">
+                  <i class="fas fa-paper-plane mr-2"></i>Send Message
+                </button>
+                
+                <!-- Success/Error Messages -->
+                <div id="formMessages" class="hidden">
+                  <div id="successMessage" class="hidden bg-green-500/20 border border-green-500/30 text-green-400 px-4 py-3 rounded-lg">
+                    <i class="fas fa-check-circle mr-2"></i>Thank you! Your message has been sent successfully.
+                  </div>
+                  <div id="errorMessage" class="hidden bg-red-500/20 border border-red-500/30 text-red-400 px-4 py-3 rounded-lg">
+                    <i class="fas fa-exclamation-circle mr-2"></i>Sorry, there was an error sending your message. Please try again.
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+        
+        </div> <!-- End scrollable content container -->
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
